@@ -1,0 +1,99 @@
+Auth: |
+  <b>Auth Pengguna bisa pakai perintah Admin meskipun tanpa hak admin di obrolan Anda.</b>
+
+  <b>● {0}</b> [Username] - Tambah pengguna ke DAFTAR AUTH Grup.
+  <b>● {1}</b> [Username] - Hapus pengguna dari DAFTAR AUTH grup.
+  <b>● {2}</b> - Lihat DAFTAR AUTH Grup.
+
+Admin: |
+  <b>c artinya saluran play</b>
+
+  <b>● {0}</b> - Jeda musik.
+  <b>● {1}</b> - Lanjutkan musik.
+  <b>● {2}</b> - Matikan suara musik.
+  <b>● {3}</b> - Nyalakan suara musik.
+  <b>● {4}</b> - Lewati musik.
+  <b>● {5}</b> - Hentikan musik.
+  <b>● {6}</b> - Acak playlist.
+  <b>● {7}</b> - Maju musik.
+  <b>● {8}</b> - Mundur musik.
+  <b>● {9}</b> - Reboot bot.
+
+  <b>● {4}</b> [Nomor (Contoh: 3)] - Lewati ke nomor tertentu di antrian.
+
+  <b>● {10}</b> [Aktifkan/Nonaktifkan] atau [Nomor 1-10] - Ulangi musik sesuai jumlah.
+
+Active: |
+  <b>● {0}</b> - Cek obrolan suara aktif.
+  <b>● {1}</b> - Cek panggilan aktif.
+  <b>● {2}</b> - Cek panggilan video aktif.
+  <b>● {3}</b> - Cek statistik bot.
+
+Play: |
+  <b>● {0}</b> - Mainkan query Anda di obrolan suara.
+  <b>● {1}</b> - Force Play: langsung mainkan tanpa ganggu antrian.
+  <b>● {2}</b> - Hubungkan saluran ke grup dan siarkan.
+  <b>● {3}</b> - Siarkan URL langsung.
+
+G-cast: |
+  <b>{0} [Pesan atau Balas ke pesan]</b> » Siarkan pesan ke obrolan yang dilayani bot.
+
+  <b><code>-pin</code></b> » Sematkan pesan yang disiarkan.
+  <b><code>-pinloud</code></b> » Sematkan pesan dan kirim pemberitahuan.
+  <b><code>-user</code></b> » Siarkan pesan ke pengguna bot.
+  <b><code>-assistant</code></b> » Siarkan pesan ke semua asisten bot.
+  <b><code>-nobot</code></b> » Jangan siarkan pesan ke grup.
+
+Bot: |
+  <b>★ {0}</b> - Statistik lagu, pengguna, obrolan, dan lagu diputar.
+  <b>★ {1}</b> - Cek pengguna Sudo bot.
+  <b>★ {2} [Nama Musik]</b> - Cari lirik musik.
+  <b>★ {3} [Nama Lagu] atau [Tautan YT]</b> - Unduh lagu dari YouTube.
+  <b>★ {4}</b> - Cek antrian musik.
+
+  <u><b>⚡️Private Bot:</b></u>
+  <b>● {5} [CHAT_ID]</b> - Izinkan chat pakai bot.
+  <b>● {6} [CHAT_ID]</b> - Larang chat pakai bot.
+  <b>● {7}</b> - Cek chat yang diizinkan.
+
+P-List: |
+  <b>{0}</b> - Cek playlist bot.
+  <b>{1}</b> - Hapus lagu dari playlist.
+  <b>{2}</b> - Mainkan playlist audio.
+  <b>{3}</b> - Mainkan playlist video.
+
+B-list: |
+  <b>● {0}</b> [ID chat] - Blacklist chat.
+  <b>● {1}</b> [ID chat] - Whitelist chat.
+  <b>● {2}</b> - Cek chat yang diblokir.
+  <b>● {3}</b> [Username] - Blokir pengguna.
+  <b>● {4}</b> [Username] - Hapus blokir pengguna.
+  <b>● {5}</b> - Cek pengguna yang diblokir.
+  <b>● {6}</b> [Username] - Gban pengguna.
+  <b>● {7}</b> [Username] - Hapus gban pengguna.
+  <b>● {8}</b> - Cek pengguna yang digban.
+
+Dev: |
+  <b><u>Tambah dan hapus sudoers:</u></b>
+  <b>{0} [Username]</b> - Tambah sudoer.
+  <b>{1} [Username]</b> - Hapus sudoer.
+  <b>{2}</b> - Cek sudoers.
+  <b><u>Heroku:</u></b>
+  <b>{3}</b> - Cek penggunaan Dyno.
+  <b>{4} [Nama Var]</b> - Cek var dari vars.
+  <b>{5} [Nama Var]</b> - Hapus var dari vars.
+  <b>{6} [Nama Var] [Nilai]</b> - Tambah/update var.
+
+  <b><u>Perintah Bot:</u></b>
+  <b>{7}</b> - Restart bot.
+  <b>{8}</b> - Perbarui bot.
+  <b>{9}</b> - Cek kecepatan server.
+  <b>{10} [aktifkan/nonaktifkan]</b> - Toggle mode pemeliharaan bot.
+  <b>{11} [aktifkan/nonaktifkan]</b> - Toggle log pencarian kueri.
+  <b>{12} [Jumlah baris]</b> - Ambil log server.
+  <b>{13} [aktifkan/nonaktifkan]</b> - Hentikan stream jika tidak ada yang mendengarkan.
+
+
+Lang : |
+  <b>{0}</b> - Ganti bahasa bot.
+ 

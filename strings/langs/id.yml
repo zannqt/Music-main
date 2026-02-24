@@ -1,0 +1,414 @@
+name: 🇮🇩 Iɴᴅᴏɴᴇsɪᴀ
+
+# General Strings
+general_1 : "🔄 Balas pesan pengguna atau berikan nama pengguna/user_id."
+general_2 : "❌ Kesalahan! Penggunaan perintah yang salah."
+general_3 : "⚠️ Beberapa **pengecualian terjadi** saat memproses permintaan Anda.\n\nJenis pengecualian: {0}"
+general_4 : "👤 Anda adalah admin anonim di grup obrolan ini!\nKembali ke akun pengguna untuk mendapatkan hak admin."
+general_5 : "🔑 Anda harus menjadi admin dengan hak **kelola obrolan video** untuk melakukan tindakan ini."
+general_6 : "📺 Bot tidak melakukan streaming di obrolan video."
+
+# Kelas - Telegram.py
+tg_1 : "⚠️ Bot **kelebihan beban** dengan unduhan saat ini.\n\n**Coba setelah:** {0} (__waktu yang diharapkan__)"
+tg_2 : "❌ Gagal mengunduh media dari Telegram."
+
+# Inti - Call.py
+call_1 : "🤖 Bot memerlukan izin **admin** untuk mengundang akun asisten ke saluran Anda."
+call_2 : "🚫 Asisten diblokir di grup atau saluran Anda.\nHarap batalkan pemblokiran dan putar lagu lagi\n\n**Nama pengguna Asisten:** @{0}\n**ID Asisten:** {1}"
+call_3 : "❗ Pengecualian terjadi saat mengundang akun asisten ke Anda.\n\n**Alasan**: {0}"
+call_4 : "🔗 Bot memerlukan izin **mengundang pengguna melalui tautan** untuk mengundang akun asisten ke grup obrolan Anda." 
+call_5 : "⏳ Akun Asisten akan bergabung dalam 5 detik, harap tunggu..."
+call_6 : "✅ Akun Asisten {0} berhasil bergabung.\n\nMemulai musik sekarang."
+call_7 : "❌ **Gagal mengganti aliran**\nSilakan gunakan /lewati untuk mengganti trek lagi."
+call_8 : "📥 Mengunduh trek berikutnya dari daftar putar...."
+call_9 : "📉 Asisten bergabung dengan terlalu banyak obrolan, oleh karena itu asisten tidak dapat bergabung di sini\nHubungi [Grup Dukungan]({0}) untuk memperbaiki dan memberi tahu masalah ini."
+call_10: "⏳ Asisten dalam mode FloodWait karena harus bergabung/keluar, harap tunggu {0} detik."
+
+# PLUGIN - Auth.py
+auth_1 : "🔒 Anda hanya dapat memiliki 20 pengguna dalam daftar pengguna resmi grup Anda (aul)."
+auth_2 : "✅ Ditambahkan ke daftar pengguna resmi grup Anda." 
+auth_3 : "⚠️ Sudah ada dalam daftar pengguna resmi."
+auth_4 : "❌ Dihapus dari daftar pengguna resmi grup ini."
+auth_5 : "🚫 Pengguna yang ditargetkan bukan pengguna resmi."
+auth_6 : "🔄 Sedang mengambil pengguna resmi...harap tunggu!"
+auth_7 : "**Daftar pengguna resmi[aul]:**\n\n"
+auth_8 : "┗ Ditambahkan oleh:-"
+
+# PLUGIN - Admin
+admin_1 : "🎶➻ Musik sudah dijeda!"
+admin_2 : "🎶➻ Musik dijeda oleh {}!"
+admin_3 : "🎶➻ Musik sudah dilanjutkan."
+admin_4 : "🎶➻ Musik dilanjutkan oleh {}"
+admin_5 : "🔇➻ Musik sudah dimatikan"
+admin_6 : "🔇➻ Musik dimatikan oleh {}!"
+admin_7 : "🔊➻ Musik sudah dihidupkan"
+admin_8 : "🔊➻ Musik dihidupkan oleh {}!"
+admin_9 : "⏹️➻ Musik diakhiri/dihentikan oleh {}!"
+admin_10: "⏭️➻ Musik dilewati oleh {}! Tidak ada lagi musik dalam antrean"
+admin_11 : "❌ Terjadi kesalahan saat mengubah aliran ke **{0}**\n\nSilakan gunakan /lewati lagi."
+admin_12 : "🚫 Tidak dapat melompat ke trek tertentu karena pemutaran loop diaktifkan. Nonaktifkan pemutaran loop melalui `/loop enable` untuk menggunakan fitur ini." 
+admin_13 : "🔢 Harap gunakan angka numerik untuk trek tertentu, seperti 1, 2, atau 4, dst." 
+admin_14 : "⚠️ Minimal 2 trek diperlukan dalam antrean untuk melompat ke nomor tertentu. Periksa antrean dengan /queue"
+admin_15 : "❗ Tidak cukup trek dalam antrean untuk nilai yang Anda berikan. Harap pilih angka antara 1 dan {0}"
+admin_16 : "🚫 Gagal melompat ke trek tertentu.\n\nPeriksa antrean kiri dengan /queue"
+admin_17 : "{0}.. ⏳ Harap Tunggu"
+admin_18 : "❌ Daftar Admin Tidak Ditemukan\n\nHarap muat ulang daftar admin melalui /admincache atau /reload"
+admin_19 : "🔑 Anda harus menjadi admin dengan hak mengelola obrolan suara untuk melakukan ini.\nJika Anda sudah menjadi admin, muat ulang admincache melalui /admincache"
+admin_20 : "✅ Cache admin berhasil dimuat ulang." 
+admin_21 : "❌ Tidak ada yang bisa diacak di dalam antrean"
+admin_22 : "🚫 Gagal diacak.\n\nPeriksa antrean: /antrian"
+admin_23 : "**Antrean Diacak oleh {0}**\n\nPeriksa antrean yang diacak: /antrian"
+admin_24 : "**Penggunaan:**\n/loop [aktifkan/nonaktifkan] atau [Angka antara 1-10]\n\nContoh: `/loop 5`"
+admin_25 : "🔁 Loop diaktifkan oleh **{0}** selama **{1}** kali. Bot sekarang akan mengulang musik yang sedang diputar di obrolan suara selama **{1}** kali"
+admin_26 : "⚠️ Harap gunakan angka antara 1-10 untuk pemutaran loop"
+admin_27 : "🔁 Pemutaran Loop telah dinonaktifkan"
+admin_28 : "📏 Penggunaan:\n/seek atau /seekback [Durasi dalam detik]"
+admin_29 : "🔢 Harap gunakan durasi numerik detik seperti 10-20-30 detik untuk mencari"
+admin_30 : "❌ Maaf, tetapi Anda tidak dapat mencari aliran yang sedang diputar. Aliran tersebut hanya dapat dilewati atau dihentikan."
+admin_31 : "🚫 Bot tidak dapat mencari karena durasi yang diberikan terlalu tinggi. Anda perlu mencari ke durasi yang lebih rendah dan ingat bahwa waktu tersisa 10 detik setelah pencarian.\n\nSaat ini diputar **{0}** menit..."
+admin_32 : "⏳➻ Harap Tunggu... Mencari aliran yang sedang berlangsung."
+admin_33 : "✅➻ Berhasil Mencari Aliran ke {0} Menit"
+admin_34 : "❌➻ Gagal mencari aliran saat ini."
+
+
+# Bot 
+
+# Mulai
+start_1 : "Hai, saya {0} .\n\n➻ Saya adalah bot streaming Telegram dengan beberapa fitur berguna.\n\nPlatform yang didukung: YouTube, Spotify, SoundCloud, dll.\n\nSilakan tambahkan saya ke grup Anda."
+start_2 : "Hai,\n ini adalah {0}\n\nBot pemutar musik cepat dan kuat dengan beberapa fitur luar biasa.\n\nUsername asisten: @{1}\nID asisten: {2}"
+start_3 : "Pemilik {0}, {1} baru saja bergabung dengan chat Anda."
+start_4 : "Pengguna sudo {0}, {1} baru saja bergabung dengan chat Anda."
+start_5 : "🦸 **Supergroup diperlukan** 🦸\n\nSilakan ubah **grup** Anda menjadi **supergroup** dan kemudian tambahkan saya kembali.\n\n**Bagaimana cara membuat supergroup?**\n🥱 Buat riwayat obrolan grup Anda **terlihat** sekali."
+start_6 : "**Chat yang diblokir**\n\nChat ini diblokir untuk menggunakan bot. Minta pengguna sudo untuk memasukkan chat Anda ke daftar putih, pengguna sudo [list]({0})."
+start_7 : "Hei :) Saya aktif sejak **{0}**"
+
+# Pesan Bantuan
+help_1 : "Klik tombol di bawah untuk informasi lebih lanjut. Jika Anda mengalami masalah, Anda dapat bertanya di chat dukungan.\n\nSemua perintah dapat digunakan dengan: /"
+help_2 : "Hubungi saya di PM untuk bantuan."
+
+# Pesan Pengaturan
+setting_1 : "⚙️ **Pengaturan Bot Musik**\n\n🖇**Grup:** {0}\n🔖**ID Grup:** `{1}`\n\n💡**Pilih tombol fungsi di bawah yang ingin Anda edit atau ubah.**"
+setting_3 : "⁉️ Apa ini?\n\n1) Langsung: Memutar kueri pencarian langsung. Gunakan -v untuk memutar video dalam mode langsung.\n\n2) Inline: Mengembalikan Tombol Markup Inline untuk memilih antara video & audio."
+setting_4 : "⁉️ Apa ini?\n\n👥 Semua orang: Siapa saja dapat menggunakan perintah admin (lewati, jeda, lanjutkan, dll) yang ada di grup ini.\n\n🙍 Hanya Admin: Hanya admin dan pengguna yang berwenang yang dapat menggunakan perintah admin."
+setting_5 : "Pengguna yang Sah Tidak Ditemukan\n\nAnda dapat mengizinkan pengguna non-admin untuk menggunakan perintah admin saya dengan /auth dan menghapusnya dengan menggunakan /unauth."
+setting_9 : "⁉️ Apa ini?\n\nSaat diaktifkan, Bot akan menghapus pesannya setelah {0} untuk membuat obrolan Anda bersih dan jelas."
+setting_10 : "⁉️ Apa ini?\n\n1) Grup: Memutar musik di grup tempat perintah diberikan.\n\n2) Channel: Memutar musik di channel yang Anda inginkan. Tentukan ID channel melalui /channelplay."
+setting_11 : "⁉️ Apa ini?\n\n1) Semua orang: Siapa saja yang ada di grup ini dapat memutar musik di sini.\n\n2) Hanya Admin: Hanya admin yang dapat memutar musik di grup ini."
+setting_12 : "❌ Anda belum mendefinisikan ID channel untuk mode channel. Harap tentukan dengan /channelplay."
+setting_13 : "Tidak dapat mengubah mode pemutaran dalam panggilan grup aktif. Harap hentikan obrolan suara terlebih dahulu dengan /stop."
+setting_14 : "⁉️ Apa ini?\n\nSaat diaktifkan, Bot akan segera menghapus perintah yang dijalankan (/play, /pause, /shuffle, /stop, dll).\n\nBot akan memerlukan hak admin untuk menghapus pesan agar ini bekerja dengan baik."
+setting_15 : "Gagal menyelesaikan peer, Pastikan Anda telah menambahkan bot ke channel Anda dan mempromosikannya sebagai admin.\n\nCoba atur /channelplay lagi.."
+setting_16 : "⁉️ Apa ini?\n\nSaat diaktifkan, Bot akan menyarankan Anda..."
+
+# Pengaturan Callbacks
+set_cb_1 : "🎵 Mendapatkan panel kualitas audio..."
+set_cb_2 : "📺 Mendapatkan panel kualitas video..."
+set_cb_3 : "🔒 Mendapatkan panel pengguna otentikasi..."
+set_cb_4 : "🎮 Mendapatkan panel mode pemutaran..."
+set_cb_5 : "🧹 Mendapatkan panel mode bersih..."
+set_cb_6 : "⚙️ Menyusun perubahan."
+set_cb_7 : "🔄 Mendapatkan daftar pengguna otentikasi.. harap tunggu."
+set_cb_8 : "🔙 Kembali.."
+
+ustats_1 : "🚫 Tidak ada statistik pengguna ditemukan."
+ustats_2 : "🎶 Anda telah memutar **{0}** lagu hingga sekarang dengan jumlah pemutaran **{1}** kali.\n\nTop **{2}** yang diputar oleh Anda:\n\n"
+
+# Statistik Global
+gstats_1 : "📊 Mendapatkan statistik global, ini bisa memakan waktu..."
+gstats_2 : "🚫 Tidak ada statistik global ditemukan."
+gstats_3 : "📊 Mendapatkan top 10 global {0} dari bot, ini bisa memakan waktu..."
+gstats_4 : "**Total kueri di bot:** {0}\n\n{1} telah memutar **{2}** lagu hingga sekarang dengan jumlah pemutaran **{3}** kali.\n\n**Top {4} lagu:**\n"
+gstats_5 : "**Top {0} obrolan dari {1}:**\n\n"
+gstats_6 : "**Top {0} pengguna dari {1}:**\n\n"
+gstats_7 : "🎶 Grup chat ini telah memutar **{0}** lagu hingga sekarang dengan jumlah pemutaran **{1}** kali.\n\nTop {2} yang diputar oleh grup chat ini:\n\n"
+gstats_8 : "📊 Mendapatkan statistik umum bot dan informasi.. ini bisa memakan waktu..."
+gstats_9 : "**Top 10 global bot**\n\nPilih tombol di bawah untuk memeriksa statistik global dari server bot."
+gstats_10 : "**Statistik global dari {0}**\n\nPilih tombol di bawah untuk memeriksa statistik global dari server bot."
+gstats_11 : "**Statistik umum dari {0}**\nPilih tombol di bawah untuk memeriksa statistik global dari server bot.\n\nGunakan /gstats untuk memeriksa lagu, obrolan, pengguna terbaik, dan banyak hal lainnya."
+
+# Pemutaran 
+# Pesan Callback Pemutaran
+playcb_1 : "🚫 Ini bukan untuk Anda! Cari milik Anda sendiri."
+playcb_2 : "🔄 Mendapatkan hasil berikutnya..."
+
+# Pesan Pemutaran Channel
+cplay_1 : "🎶 Anda dapat memutar musik di channel dari chat ini [{0}] ke channel lain atau channel yang terhubung dengan chat Anda.\n\n**Untuk channel yang terhubung:**\n/{1} terhubung\n\n**Untuk channel lain:**\n/{1} [ID channel]"
+cplay_2 : "🚫 Chat ini tidak memiliki channel yang terhubung."
+cplay_3 : "✅ Channel didefinisikan ke {0}\n\nID Channel: {1}"
+cplay_4 : "❌ Gagal mendapatkan channel.\n\nPastikan Anda telah menambahkan bot ke channel Anda dan mempromosikannya sebagai admin.\nGanti channel melalui /channelplay atau nonaktifkan mode channel melalui /playmode."
+cplay_5 : "🚫 Hanya channel yang didukung."
+cplay_6 : "🔑 Anda perlu menjadi **pemilik** channel [{0}] untuk menghubungkannya dengan grup ini.\n**Pemilik channel:** @{1}\n\nSebagai alternatif, Anda dapat menghubungkan grup Anda dengan channel itu dan mencoba menghubungkannya dengan `/channelplay terhubung`."
+
+# Pesan Pemutaran
+play_1 : "🔎"
+play_2 : "📺 **Mode pemutaran channel**\nMemproses kueri... harap tunggu!\n\n**Channel yang terhubung:** {0}"
+play_3 : "❌ Gagal memproses kueri!"
+play_4 : "🔒 **Hanya admin yang bisa bermain**\nHanya admin dan pengguna yang sah yang dapat memutar musik di grup ini.\n\nUbah mode melalui /playmode dan jika Anda sudah menjadi admin, muat ulang admincache melalui /admincache atau /reload."
+play_5 : "❌ Gagal memproses file audio.\n\nUkuran file audio harus kurang dari 100 MB."
+play_6 : "⏳ **Batas durasi terlampaui**\n\n**Durasi yang diizinkan:** {0} menit\n**Durasi yang diterima:** {1} menit"
+play_7 : "🚫 Maaf! Bot hanya mengizinkan jumlah panggilan video terbatas karena masalah kelebihan beban CPU. Banyak chat lain yang menggunakan panggilan video saat ini. Cobalah beralih ke audio atau coba lagi nanti."
+play_8 : "❌ Ekstensi file video tidak valid!\n\n**Format yang didukung:** {0}"
+play_9 : "❌ Ukuran file video harus kurang dari 1 GB."
+play_10 : "📋 **Fitur daftar putar YouTube**\n\nPilih mode di mana Anda ingin memutar seluruh daftar putar YouTube."
+play_11 : "**Judul:** {0}\n\n🕕**Durasi:** {1} menit"
+play_12 : "🎵 **Daftar putar Spotify**\n\nDiminta oleh: {0}"
+play_13 : "🍏 **Daftar putar Apple**\n\nDiminta oleh: {0}"
+play_14 : "❌ **Tidak dapat memverifikasi URL.**\nBot bertanya-tanya apakah URL ini milik salah satu platform berikut: YouTube, Apple Music, Spotify, Resso, dan SoundCloud.\n\nAnda dapat menggunakan /stream untuk m3u8 atau tautan jarak jauh."
+play_15 : "🔴 **Live stream terdeteksi**\n\nSistem mendeteksi tautan lagu Anda sebagai siaran langsung. Ingin memutar siaran langsung?"
+play_16 : "❌ Gagal mengambil detail lagu; mungkin lagu tersebut dibatasi umur di YouTube. Cobalah memutar yang lain."
+play_17 : "🚫 Tidak dapat memutar kueri Spotify jenis ini!\n\nSaya hanya bisa memutar lagu, album, artis, dan daftar putar Spotify."
+play_18 : "🔊 **Tidak ada obrolan suara aktif**\n\nUntuk menggunakan pemutaran paksa, harus ada obrolan suara aktif."
+play_19 : "Saya rasa itu bukan URL yang dapat diputar. Jika Anda yakin itu adalah URL yang dapat diputar, silakan gunakan /stream <url>."
+
+# Daftar Putar
+
+playlist_1: "📋 **Penggunaan:** /play [nama musik atau tautan YouTube atau balas audio]\n\nJika Anda ingin memutar daftar putar server bot, tekan tombol di bawah ini."
+playlist_2: "🔄 Mengambil daftar putar Anda... harap tunggu!"
+playlist_3: "🚫 Anda tidak memiliki daftar putar di server bot."
+playlist_4: "📃 Daftar putar yang diambil:\n\n"
+playlist_5: "⏳ Durasi- {0} Menit"
+playlist_6: "📩 Hubungi saya di PM untuk menghapus daftar putar."
+playlist_7: "🎵 Lagu dalam daftar putar: {0}\n\nTekan tombol untuk menghapus lagu tertentu dari daftar putar Anda.\n\nUntuk menghapus seluruh daftar putar: tekan tombol 'hapus seluruh daftar putar'."
+playlist_8: "🚫 Sudah ada\n\nLagu ini sudah ada di daftar putar Anda."
+playlist_9: "🚫 Maaf! Anda hanya dapat memiliki {0} lagu dalam daftar putar."
+playlist_10: "➕ Penambahan daftar putar\n\n{0}\nDitambahkan ke daftar putar Anda."
+playlist_11: "✅ Lagu berhasil dihapus."
+playlist_12: "❌ Gagal menghapus lagu."
+playlist_13: "🗑️ Seluruh daftar putar Anda telah dihapus dari server."
+playlist_14: "⚠️ **Apakah Anda yakin ingin menghapus seluruh daftar putar?**\n\nAnda akan kehilangan daftar putar dan ini tidak dapat dipulihkan nanti."
+playlist_15: "[🎶 Periksa seluruh daftar putar]({0})"
+playlist_16: "🔄 Daftar putar yang sedang diantrekan:"
+playlist_17: "📍 Posisi Antrean -"
+playlist_18: "[🎶 Periksa seluruh daftar putar yang diantrekan]({0})\n\nPosisi antrean terakhir: **{1}**"
+playlist_19: "🚫 Grup tidak memiliki daftar putar di server bot."
+playlist_20: "🎵 Lagu telah ditambahkan ke daftar putar Anda!"
+playlist_21: "⏳ Menambahkan lagu ke daftar putar Anda...."
+playlist_22: "🔗 Harap berikan tautan YouTube lagu/daftar putar atau nama lagu untuk ditambahkan ke daftar putar Anda."
+playlist_23: "🗑️ Semua lagu telah dihapus dari daftar putar Anda."
+playlist_24: "🪄 Lagu telah dihapus dari daftar putar Anda."
+playlist_25: "⏱️ Harap tunggu\n🗑️ Menghapus daftar putar Anda...."
+
+saavn_1: "😞 Maaf! Saat ini, bot tidak dapat memutar URL Podcast Saavn."
+
+# Mode Putar
+playmode_1: "🎮 Pilih mode untuk memutar kueri di grup Anda [{0}]."
+playmode_2: "✅ Pengaturan berhasil diubah dan disimpan oleh {0}."
+
+# Stream 
+str_1: "🔗 Harap berikan tautan m3u8 atau tautan indeks."
+str_2: "✅ Streaming valid terverifikasi\n\nHarap tunggu, memproses tautan..."
+str_3: "❌ Tidak dapat melakukan streaming langsung YouTube. Format langsung tidak ditemukan."
+
+# TopPlay
+tracks_1: "**🔄 Memproses {0} daftar putar 10 teratas**\n\n**Diminta oleh:** {1}\n\nPeriksa 10 lagu teratas dengan /gstats."
+tracks_2: "❌ **Kesalahan**\n\nTidak ada **{0} daftar putar 10 teratas** di server bot. Harap coba daftar putar lain."
+
+# ALAT
+
+# Lirik
+lyrics_1: "**PENGGUNAAN:**\n\n/lyrics [nama musik]"
+lyrics_2: "🔍 mencari lirik..."
+lyrics_3: "❌ Gagal mengambil lirik 🥲.\n\n**Pencarian untuk:** {0}"
+lyrics_4: "Klik tombol di bawah ini untuk mendapatkan lirik pencarian agar terhindar dari spam panjang."
+
+# Ping
+ping_1: "» {0} sedang memping..."
+ping_2: "**» PONG**: `{0}`ms \n\n<b><u>Status sistem {1}:</u></b>\n\n🌋 Waktu aktif : {2}\n🌋 RAM : {3} \n🌋 CPU : {4} \n🌋 Disk : {5} \n🌋 Py-tgcalls : `{6} ms`"
+
+# Lagu
+song_1: "🚫 Anda hanya dapat mengunduh musik atau video dari YouTube di chat pribadi. Silakan mulai di chat pribadi."
+song_2: "**PENGGUNAAN:**\n\n/song [nama musik] atau [tautan YouTube]"
+song_3: "❌ Tautan langsung terdeteksi. Saya tidak dapat mengunduh video langsung YouTube."
+song_4: "**JUDUL**: {0}\n\nPilih jenis untuk diunduh."
+song_5: "❌ Tautan YouTube tidak valid."
+song_6: "🔄 Mengambil format...\n\nHarap tunggu..."
+song_7: "❌ Gagal mendapatkan format video yang tersedia. Harap coba lagu lain."
+song_8: "📥 Pengunduhan dimulai\n\nHarap tunggu beberapa saat..."
+song_9: "❌ Gagal mengunduh lagu dari yt-dl\n\n**Alasan:** {0}"
+song_10: "❌ Gagal mengunggah ke server Telegram."
+song_11: "📤 Pengunggahan dimulai\nHarap tunggu..."
+
+
+#Play
+P_B_1 : "🎵 Putar audio"
+P_B_2 : "🎥 Putar video"
+P_B_3 : "🏮 Mulai siaran langsung"
+P_B_4 : "🎵 Putar daftar putar"
+
+P_B_5 : "Bisukan"
+P_B_6 : "Bunyikan"
+P_B_7 : "✚ Daftar Putar"
+
+#Playlist
+PL_B_1 : "🚀 Putar daftar putar"
+PL_B_2 : "Daftar Putar"
+PL_B_3 : "✚ Panel Kontrol"
+
+# Play Buttons
+PL_B_4 : "📡 Mode Putar"
+PL_B_5 : "🔄 Hapus Seluruh Daftar Putar"
+PL_B_6 : "↗️ Hapus Daftar Putar"
+PL_B_7 : "❗️ Ya, Saya Yakin. Hapus"
+PL_B_8 : "🔢 Putar 10 Teratas"
+PL_B_9 : "🤖 Putar 10 Lagu Global Teratas"
+PL_B_10 : "🏘 Putar 10 Lagu Grup Teratas"
+PL_B_11 : "👤 Putar 10 Lagu Pribadi Teratas"
+PL_B_12 : "🏘 Putar Daftar Putar Grup"
+
+# Settings
+ST_B_1 : "🔊 Kualitas Audio"
+ST_B_2 : "🎥 Kualitas Video"
+ST_B_3 : "🎩 Pengguna Terverifikasi"
+ST_B_4 : "📱 Dasbor"
+ST_B_5 : "▶️ Mode Putar"
+ST_B_6 : "🏴‍☠️ Bahasa"
+ST_B_7 : "🔄 Mode Bersih"
+ST_B_8 : "{0} Kualitas Rendah"
+ST_B_9 : "{0} Kualitas Sedang"
+ST_B_10 : "{0} Kualitas Tinggi"
+ST_B_11 : "{0} Kualitas Studio"
+ST_B_12 : "{0} Kualitas SD-360p"
+ST_B_13 : "{0} Kualitas SD-480p"
+ST_B_14 : "{0} Kualitas HD-720p"
+ST_B_15 : "{0} Kualitas FHD-1080p"
+ST_B_16 : "{0} Kualitas QHD-2k"
+ST_B_17 : "{0} Kualitas QHD-4k"
+ST_B_18 : "✅ Diaktifkan"
+ST_B_19 : "❌ Dinonaktifkan"
+ST_B_20 : "👤 Admin"
+ST_B_21 : "👥 Semua Orang"
+ST_B_22 : "📋 Daftar Pengguna Terverifikasi"
+ST_B_23 : "🔎 Mode Pencarian"
+ST_B_24 : "✅ Langsung"
+ST_B_25 : "✅ Inline"
+ST_B_26 : "👨‍⚖️ Perintah Admin"
+ST_B_27 : "🏘 Grup"
+ST_B_28 : "🏷 Channel"
+ST_B_29 : "🫂 Jenis Putar"
+ST_B_30 : "🗑 Bersihkan Perintah"
+ST_B_31 : "🧑‍🚀 Mode Saran"
+
+# Song Buttons
+SG_B_1 : "↗️ Buka di Obrolan Pribadi"
+SG_B_2 : "🔊 Audio"
+SG_B_3 : "🎥 Video"
+
+# Stats
+SA_B_1 : "📢 10 Obrolan Teratas"
+SA_B_2 : "🔢 10 Lagu Teratas"
+SA_B_3 : "🧛 10 Pengguna Teratas"
+SA_B_4 : "🏷 10 Teratas Di Sini"
+SA_B_5 : "💡 Statistik Keseluruhan"
+SA_B_6 : "👤 Statistik Pengguna"
+SA_B_7 : "🔢 Statistik 10 Teratas Global"
+SA_B_8 : "🤖 Statistik Bot"
+
+# Queue
+QU_B_1: "📋 Daftar Antrian"
+QU_B_2: "▶️ Diputar {0} dari {1} menit"
+
+# Sudo Users
+sudo_1: "{0} sudah menjadi pengguna sudo."
+sudo_2: "✅ Menambahkan **{0}** sebagai pengguna sudo."
+sudo_3: "❌ Bukan bagian dari pengguna sudo bot."
+sudo_4: "🚫 Dihapus dari daftar pengguna sudo bot."
+sudo_5: "🔥 <u>**pemilik:**</u>\n"
+sudo_6: "\n🔥 <u>**sudoers:**</u>\n"
+sudo_7: "🔍 Tidak ada pengguna sudo yang ditemukan."
+
+# Block
+block_1: "{0} sudah diblokir dari bot."
+block_2: "🚫 Menambahkan **{0}** ke daftar blokir bot. Pengguna tidak akan bisa menggunakan bot dalam kondisi apa pun.\n\nPeriksa pengguna yang diblokir: /blockedusers"
+block_3: "🆓 Pengguna sudah bebas."
+block_4: "✅ Pengguna dihapus dari daftar blokir. Pengguna sekarang bisa menggunakan bot."
+block_5: "🔍 Tidak ada pengguna yang diblokir ditemukan."
+block_6: "⏳ Mengambil daftar pengguna yang diblokir...harap tunggu!"
+block_7: "**Pengguna yang Diblokir:**\n\n"
+
+# Blacklist Chats
+black_1: "**Penggunaan:**\n/blacklistchat [CHAT_ID]"
+black_2: "🚫 Obrolan sudah masuk daftar hitam."
+black_3: "✅ Obrolan berhasil ditambahkan ke daftar hitam."
+black_4: "**Penggunaan:**\n/whitelistchat [CHAT_ID]"
+black_5: "✅ Obrolan sudah masuk daftar putih."
+black_6: "✅ Obrolan berhasil dihapus dari daftar hitam."
+black_7: "**Obrolan dalam daftar hitam:**\n\n"
+black_8: "🔍 Tidak ada obrolan dalam daftar hitam."
+
+# Video Limit
+vid_1: "**Penggunaan:**\n/set_video_limit [jumlah obrolan] atau [nonaktifkan]"
+vid_2: "🔢 Gunakan angka untuk mengatur batas."
+vid_3: "📊 Batas maksimum panggilan video ditetapkan untuk {0} obrolan."
+vid_4: "🚫 Panggilan video dinonaktifkan."
+
+# Maintenance
+maint_1: "**Penggunaan:**\n/maintenance [enable|disable]"
+maint_2: "🔧 Mode pemeliharaan diaktifkan."
+maint_3: "🔧 Mode pemeliharaan dinonaktifkan."
+maint_4: "🛠️ Bot sedang dalam mode pemeliharaan. Kunjungi dukungan untuk mengetahui alasannya."
+maint_5: "Mode Pemeliharaan sudah Dinonaktifkan."
+maint_6: "Mode Pemeliharaan sudah Diaktifkan."
+
+# Log
+log_1: "**Penggunaan:**\n/logger [enable|disable]"
+log_2: "✅ Log diaktifkan."
+log_3: "❌ Log dinonaktifkan."
+
+# Video Mode
+vidmode_1: "**Penggunaan:**\n/videomode [download|m3u8]"
+vidmode_2: "📥 Mode putar video diatur sebagai pengunduh. Bot akan mengunduh trek sekarang."
+vidmode_3: "🔗 Mode putar video diatur sebagai m3u8. Bot sekarang dapat memutar trek secara langsung."
+
+# Broadcast
+broad_1: "**📢 Pesan disiarkan di {0} obrolan dengan {1} pin dari bot.**"
+broad_2: "🔊 Memulai siaran asisten..."
+broad_3: "**Siaran asisten:\n\n"
+broad_4: "🗣️ Asisten {0} disiarkan di {1} obrolan\n"
+broad_5: "**Penggunaan**:\n/broadcast [PESAN] atau [Balas Pesan]"
+broad_6: "❗ Harap berikan teks untuk disiarkan."
+broad_7: "**📬 Pesan disiarkan ke {0} pengguna dengan {1} pin dari bot.**"
+
+# Heroku
+heroku_1: "🔑 Pastikan **Heroku API Key** dan **App Name** Anda dikonfigurasi dengan benar di Heroku."
+heroku_2: "📜 Anda hanya dapat mengambil log dari aplikasi Heroku."
+heroku_3: "**Penggunaan:**\n/get_var [Nama Variabel]"
+heroku_4: "🚫 Tidak dapat menemukan variabel tersebut."
+heroku_5: "❌ File .env tidak ditemukan."
+heroku_6: "**Penggunaan:**\n/del_var [Nama Variabel]"
+heroku_7: "✅ {0} telah dihapus."
+heroku_8: "**Penggunaan:**\n/set_var [Nama Variabel] [Nilai Variabel]"
+heroku_9: "✅ {0} berhasil diperbarui."
+heroku_10: "✅ {0} berhasil ditambahkan."
+heroku_11: "🛠️ Hanya untuk aplikasi Heroku."
+heroku_12: "🔍 Memeriksa penggunaan Heroku...harap tunggu!"
+heroku_13: "🔄 Memeriksa pembaruan yang tersedia..."
+heroku_14: "⚠️ Kesalahan perintah git."
+heroku_15: "❌ Repositori git tidak valid."
+
+# Private Bot Mode
+pbot_1: "**Penggunaan:**\n/authorize [CHAT_ID]"
+pbot_2: "**Penggunaan:**\n/unauthorize [CHAT_ID]"
+pbot_3: "✅ Obrolan ditambahkan ke daftar yang diizinkan."
+pbot_4: "✅ Obrolan dihapus dari daftar yang diizinkan."
+pbot_5: "🔒 Obrolan sudah ada di daftar yang diizinkan."
+pbot_6: "🚫 Tidak ada obrolan seperti itu di daftar yang diizinkan."
+pbot_7: "❌ Gagal memverifikasi chat_id.\n\nPastikan formatnya numerik dan benar. Jangan gunakan nama pengguna obrolan atau tautan."
+pbot_8: "⏳ Harap tunggu... Mengambil obrolan yang diizinkan..."
+pbot_9: "**<b>Obrolan yang Diambil:</b>**\n\n"
+pbot_10: "🤖 Obrolan privat"
+pbot_11: "🔍 Tidak ada obrolan yang diizinkan ditemukan."
+pbot_12: "🚫 Mode bot privat dinonaktifkan.\n\nUntuk menggunakan bot Anda sebagai bot privat, pastikan **PRIVATE_BOT_MODE** = **TRUE**"
+pbot_13: "\n**<b>Obrolan yang Tidak Diambil:</b>**\n\n"
+
+# Global Ban Messages
+gban_1: "🚫 Anda tidak bisa melakukan gban pada diri sendiri? Pemula sekali!"
+gban_2: "🙄 Anda ingin saya melakukan gban pada diri sendiri?"
+gban_3: "🤨 Anda ingin saya melakukan gban pada mantan saya?"
+gban_4: "{0} sudah **gbanned** dari bot."
+gban_5: "**🌍 Gban global dijalankan di database BOT oleh Tim Rext**\n\n**Gban pada {0}**\n\n**Waktu yang diperkirakan**: {1}."
+gban_6: "**✅ Berhasil di-gban di database BOT\n\nMembanned **{0}** dari **{1}** obrolan\n**Gbanned oleh Tim Rext**"
+gban_7: "{0} tidak **gbanned**, bagaimana saya bisa membatalkannya?"
+gban_8: "**🔓 Membuka blokir {0}**\n\nWaktu yang diperkirakan: {1}."
+gban_9: "**✅ Berhasil membuka blokir di database BOT\n\nUnbanned **{0}** dari **{1}** obrolan\n**Unbanned oleh Tim Rext**"
+gban_10: "🚫 Tidak ada yang di-gban."
+gban_11: "⏳ Mengambil daftar pengguna yang di-gban..."
